@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/dekster276-a11y/RiftView"
+version = "0.1.0-alpha.3"
+
+[info]
+name = "RiftView"
+description = "3D Nether portal previews and faster travel for single-player Bedrock 1.26.71.01 on LeviLauncher Android. By ItsTelberYT."
+tags = ["utility", "visual"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/RiftView.mcmod"]

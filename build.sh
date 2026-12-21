@@ -22,7 +22,7 @@ mkdir -p out
 "$bin/llvm-nm" -D out/libRiftView.so | grep ' T PLGetModRegistration'
 python3 - <<'PY'
 import zipfile
-with zipfile.ZipFile('out/RiftView-1.26.71.01-alpha2.levipack','w',zipfile.ZIP_DEFLATED) as z:
+with zipfile.ZipFile('out/RiftView-1.26.71.01-alpha3.levipack','w',zipfile.ZIP_DEFLATED) as z:
     for name in ['manifest.json','LICENSE.BedrockTools','LICENSE.EnhancedFallingTrees']:
         z.write(name)
     z.write('out/libRiftView.so','libRiftView.so')

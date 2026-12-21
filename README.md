@@ -1,6 +1,6 @@
 # RiftView
 
-RiftView — Alpha 2 by ItsTelberYT
+RiftView — Alpha 3 by ItsTelberYT
 
 Step through a Nether portal, turn around, and look back at the world you just left. Move from side to side and the view shifts with your camera, revealing blocks hidden behind nearby structures.
 
