@@ -1,0 +1,11 @@
+{
+  "type": "preload-native",
+  "name": "RiftView",
+  "author": "ItsTelberYT",
+  "description": "See a 3D preview through Nether portals and shorten the wait in Survival. Single-player only. Bedrock 1.26.71.01 ARM64.",
+  "entry": "libRiftView.so",
+  "version": "0.1.0-alpha.2",
+  "minecraft_versions": [
+    "1.26.71*"
+  ]
+}
